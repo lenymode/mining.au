@@ -1498,9 +1498,16 @@ input {
   display: flex;
   gap: 24px;
   align-items: center;
+  width: max-content;
   min-height: 50px;
   padding: 4px 0;
   overflow-x: hidden;
+  animation: stock-ticker-scroll 34s linear infinite;
+  will-change: transform;
+}
+
+.stock-ticker:hover .stock-ticker__track {
+  animation-play-state: paused;
 }
 
 .stock-item {
@@ -1547,6 +1554,16 @@ input {
   color: #ff7263;
 }
 
+@keyframes stock-ticker-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(calc(var(--stock-scroll-distance, 1200px) * -1), 0, 0);
+  }
+}
+
 .wire {
   background: #f7f7f7;
   border: 0;
@@ -1556,6 +1573,7 @@ input {
   min-height: 120px;
   grid-template-columns: 171px 28px minmax(0, 1fr) 28px;
   gap: 24px;
+  overflow: hidden;
 }
 
 .wire-logo {
@@ -1587,6 +1605,33 @@ input {
   font-size: 14px;
   font-weight: 500;
   line-height: 18px;
+}
+
+.wire-track {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  scroll-behavior: auto;
+}
+
+.wire-track__rail {
+  display: flex;
+  gap: 0;
+  transform: translate3d(0, 0, 0);
+  transition: transform .55s ease;
+  will-change: transform;
+}
+
+.wire-track__rail.is-resetting {
+  transition: none;
+}
+
+.wire-track:hover .wire-track__rail {
+  transition-duration: .7s;
+}
+
+.wire-track__rail .wire-card {
+  flex: 0 0 200px;
 }
 
 .hero-section {
@@ -1838,7 +1883,7 @@ input {
   }
 
   .stock-ticker__track {
-    overflow-x: auto;
+    overflow-x: hidden;
   }
 
   .stock-ticker::before,
@@ -1852,6 +1897,10 @@ input {
 
   .wire__inner {
     background: #f7f7f7;
+  }
+
+  .wire-track__rail .wire-card {
+    flex-basis: min(72vw, 260px);
   }
 
   .latest-panel {
