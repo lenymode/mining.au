@@ -154,3 +154,52 @@ document.querySelectorAll(".commodity-tabs button").forEach((button) => {
     button.classList.add("active");
   });
 });
+
+document.querySelectorAll("[data-commodity-strip]").forEach((strip) => {
+  let isPointerDown = false;
+  let startX = 0;
+  let startScrollLeft = 0;
+
+  const getStep = () => {
+    const firstTile = strip.querySelector(".commodity-tile");
+    if (!firstTile) return strip.clientWidth * 0.8;
+
+    const gap = Number.parseFloat(getComputedStyle(strip).columnGap) || 0;
+    return firstTile.getBoundingClientRect().width + gap;
+  };
+
+  strip.addEventListener("keydown", (event) => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+
+    event.preventDefault();
+    strip.scrollBy({
+      left: event.key === "ArrowRight" ? getStep() : -getStep(),
+      behavior: "smooth",
+    });
+  });
+
+  strip.addEventListener("pointerdown", (event) => {
+    if (event.button !== 0) return;
+
+    isPointerDown = true;
+    startX = event.clientX;
+    startScrollLeft = strip.scrollLeft;
+    strip.setPointerCapture(event.pointerId);
+  });
+
+  strip.addEventListener("pointermove", (event) => {
+    if (!isPointerDown) return;
+
+    strip.scrollLeft = startScrollLeft - (event.clientX - startX);
+  });
+
+  const stopDragging = (event) => {
+    if (!isPointerDown) return;
+
+    isPointerDown = false;
+    strip.releasePointerCapture(event.pointerId);
+  };
+
+  strip.addEventListener("pointerup", stopDragging);
+  strip.addEventListener("pointercancel", stopDragging);
+});
