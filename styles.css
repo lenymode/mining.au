@@ -1987,7 +1987,7 @@ input {
   border-radius: 0;
   background: transparent;
   color: #00877d;
-  font-family: Inter, sans-serif;
+  font-family: 'Oswald';
   font-size: 28px;
   font-weight: 800;
   line-height: 32px;
@@ -2564,74 +2564,27 @@ input {
   gap: 56px;
   padding: 48px;
   border-radius: 6px;
-  background:
-    radial-gradient(circle at 31% 99%, rgba(0, 57, 53, .95) 0 0, transparent 29%),
-    #000;
+  background: #000;
 }
 
 .daily-news-card > img {
   position: absolute;
-  z-index: 1;
-  left: 300px;
-  top: 0;
-  width: 506px;
-  height: 274px;
-  opacity: .9;
-  mix-blend-mode: screen;
+  z-index: 0;
+  left: 302px;
+  top: -92px;
+  width: 545px;
+  height: 447px;
+  opacity: .82;
   object-fit: contain;
   pointer-events: none;
 }
 
 .daily-news-card::before {
-  content: "";
-  position: absolute;
-  z-index: 0;
-  left: 218px;
-  bottom: -135px;
-  width: 360px;
-  height: 360px;
-  border-radius: 50%;
-  background: #003a36;
-  opacity: .9;
+  content: none;
 }
 
 .daily-news-card::after {
-  content: "";
-  position: absolute;
-  z-index: 0;
-  left: 392px;
-  top: -10px;
-  width: 420px;
-  height: 235px;
-  background-image:
-    url("assets/pattern-util.png"),
-    url("assets/pattern-util.png"),
-    url("assets/pattern-util.png"),
-    url("assets/pattern-util.png"),
-    url("assets/pattern-util.png"),
-    url("assets/pattern-util.png"),
-    url("assets/pattern-util.png"),
-    url("assets/pattern-util.png");
-  background-repeat: no-repeat;
-  background-size:
-    47px 47px,
-    47px 47px,
-    47px 47px,
-    47px 47px,
-    47px 47px,
-    47px 47px,
-    47px 47px,
-    47px 47px;
-  background-position:
-    0 47px,
-    92px 47px,
-    185px 0,
-    185px 93px,
-    277px 93px,
-    91px 148px,
-    143px 160px,
-    235px 160px;
-  opacity: .82;
+  content: none;
 }
 
 .daily-news-copy,
@@ -2703,8 +2656,10 @@ input {
   }
 
   .daily-news-card > img {
-    left: 8%;
-    top: -20px;
+    left: 12%;
+    top: -118px;
+    width: 520px;
+    height: 426px;
   }
 
   .daily-news-copy h2 {
@@ -2715,12 +2670,13 @@ input {
 
 /* Pixel pass: Special Features block */
 .special-features-section {
-  padding: 56px 0 80px;
+  padding: 86px 0 80px;
   background:
     radial-gradient(circle at 50% 38%, rgba(255, 255, 255, .09), rgba(255, 255, 255, 0) 38%),
     radial-gradient(circle at 50% 46%, rgba(255, 255, 255, .04), rgba(255, 255, 255, 0) 52%),
     #171717;
   color: #fff;
+  margin-bottom: 80px;
 }
 
 .special-heading {
@@ -2756,8 +2712,9 @@ input {
 
 .features-layout {
   display: grid;
-  grid-template-columns: 544px minmax(0, 1fr);
+  grid-template-columns: 544px minmax(0, 720px);
   gap: 16px;
+  align-items: start;
 }
 
 .feature-hero,
@@ -2836,6 +2793,7 @@ input {
 }
 
 .feature-hero h3 {
+  max-width: 525px;
   margin: 10px 0 6px;
   color: #fff;
   font-family: Inter, sans-serif;
@@ -2856,16 +2814,21 @@ input {
 
 .features-side {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 18px;
 }
 
 .feature-card-dark--wide {
-  grid-column: span 1;
+  grid-column: span 3;
 }
 
 .feature-card-dark--wide .feature-image {
   height: 198px;
+}
+
+.feature-card-dark:not(.feature-card-dark--wide) {
+  grid-column: span 2;
 }
 
 .feature-card-dark .feature-image {
@@ -2896,7 +2859,7 @@ input {
   justify-content: center;
   width: 170px;
   height: 44px;
-  margin: 32px auto 0;
+  margin: 32px 0 0 calc(544px + 16px);
   border-radius: 5px;
   background: #008f86;
   color: #fff;
@@ -2911,8 +2874,12 @@ input {
     grid-template-columns: 1fr;
   }
 
+  .features-button {
+    margin-inline: auto;
+  }
+
   .features-side {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 
@@ -2934,6 +2901,11 @@ input {
     grid-template-columns: 1fr;
   }
 
+  .feature-card-dark--wide,
+  .feature-card-dark:not(.feature-card-dark--wide) {
+    grid-column: auto;
+  }
+
   .feature-card-dark--wide .feature-image,
   .feature-card-dark .feature-image {
     height: 190px;
@@ -2948,16 +2920,20 @@ input {
 }
 
 .footer-newsletter {
+  display: block;
+  padding: 0;
   background: #000;
   border-bottom: 1px solid #102322;
 }
 
 .footer-newsletter__inner {
+  width: min(calc(100% - 160px), 1250px);
   min-height: 153px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 617px;
   align-items: center;
   gap: 64px;
+  margin-inline: auto;
 }
 
 .footer-newsletter h2 {
@@ -2980,6 +2956,7 @@ input {
 
 .footer-newsletter form {
   display: grid;
+  grid-template-columns: 1fr;
   gap: 6px;
 }
 
@@ -3031,19 +3008,22 @@ input {
 
 .footer-main {
   position: relative;
+  display: block;
   overflow: hidden;
+  gap: 0;
+  padding: 0;
   background: #000;
 }
 
 .footer-main::before {
   content: "";
   position: absolute;
-  left: 45%;
-  bottom: -235px;
-  width: 520px;
-  height: 520px;
+  left: calc(50% - 130px);
+  bottom: -305px;
+  width: 650px;
+  height: 650px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(0, 80, 74, .82), rgba(0, 33, 31, .65) 53%, rgba(0, 0, 0, 0) 70%);
+  background: radial-gradient(circle, rgba(0, 82, 76, .6), rgba(0, 38, 35, .35) 52%, rgba(0, 0, 0, 0) 72%);
   pointer-events: none;
 }
 
@@ -3051,29 +3031,33 @@ input {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.72) 100%);
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.56) 100%);
   pointer-events: none;
 }
 
 .footer-pattern {
   position: absolute;
   z-index: 0;
-  right: -130px;
-  top: -82px;
-  width: 850px;
-  height: auto;
-  opacity: .58;
-  mix-blend-mode: screen;
+  left: calc(50% - 90px);
+  top: 78px;
+  width: 770px;
+  max-width: none;
+  height: 632px;
+  opacity: .6;
   pointer-events: none;
 }
 
 .footer-main__grid {
+  width: min(calc(100% - 160px), 1440px);
   position: relative;
   z-index: 1;
   min-height: 460px;
   display: grid;
   grid-template-columns: 352px 232px 232px 232px 232px;
+  margin-inline: auto;
   border-left: 1px solid #192929;
+  border-top: 1px solid #192929;
+  border-bottom: 1px solid #192929;
 }
 
 .footer-brand-col,
@@ -3082,7 +3066,7 @@ input {
 }
 
 .footer-brand-col {
-  padding: 60px 32px;
+  padding: 60px 32px 60px 32px;
 }
 
 .figma-logo--footer {
@@ -3123,15 +3107,18 @@ input {
   line-height: 1;
 }
 
-.footer-col {
+.footer-main .footer-col {
   padding: 60px 32px;
   display: flex;
+  grid-template-columns: none;
+  gap: 0;
+  justify-content: flex-start;
   flex-direction: column;
   align-items: flex-start;
 }
 
 .footer-col h3 {
-  margin: 0 0 16px;
+  margin: 0 0 13px;
   color: #fff;
   font-family: Oswald, Inter, sans-serif;
   font-size: 16px;
@@ -3150,6 +3137,7 @@ input {
   font-size: 15px;
   font-weight: 600;
   line-height: 20px;
+  white-space: nowrap;
 }
 
 .footer-col span {
@@ -3166,8 +3154,20 @@ input {
 }
 
 .footer-col .live-chip {
+  flex: 0 0 auto;
+  min-height: 24px;
+  padding: 3px 7px;
   background: #3b1111;
   color: #ff3838;
+  font-size: 11px;
+  line-height: 18px;
+}
+
+.footer-col .live-chip::before {
+  content: "(•)";
+  margin-right: 3px;
+  font-size: 10px;
+  line-height: 1;
 }
 
 .footer-bottom {
@@ -3176,6 +3176,7 @@ input {
 }
 
 .footer-bottom .container {
+  width: min(calc(100% - 160px), 1440px);
   min-height: 64px;
   display: flex;
   align-items: center;
@@ -3201,13 +3202,24 @@ input {
 
 @media (max-width: 1180px) {
   .footer-newsletter__inner {
+    width: min(calc(100% - 80px), 100%);
     grid-template-columns: 1fr;
     gap: 24px;
     padding-block: 32px;
   }
 
   .footer-main__grid {
+    width: min(calc(100% - 80px), 100%);
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom .container {
+    width: min(calc(100% - 80px), 100%);
+  }
+
+  .footer-pattern {
+    left: 28%;
+    top: 210px;
   }
 
   .footer-brand-col {
@@ -3216,6 +3228,12 @@ input {
 }
 
 @media (max-width: 760px) {
+  .footer-newsletter__inner,
+  .footer-main__grid,
+  .footer-bottom .container {
+    width: min(calc(100% - 40px), 100%);
+  }
+
   .footer-inputs,
   .footer-main__grid {
     grid-template-columns: 1fr;
@@ -3231,8 +3249,16 @@ input {
   }
 
   .footer-brand-col,
-  .footer-col {
+  .footer-main .footer-col {
     padding: 36px 24px;
+  }
+
+  .footer-pattern {
+    left: 5%;
+    top: 260px;
+    width: 620px;
+    height: 508px;
+    opacity: .36;
   }
 
   .footer-bottom .container {
