@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mining.com.au Homepage</title>
+    <meta name="description" content="Pixel-focused vanilla HTML, CSS and JavaScript implementation of the Mining.com.au homepage design.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='8' y='8' width='16' height='16' rx='2' fill='%23007e77' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@700;800;900&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <aside class="ad-hero" aria-label="Advertisement">
+      <div class="ad-hero__inner">
+        <img src="assets/ad-logo-pattern.svg" alt="" class="ad-pattern">
+        <span class="ad-label">AD Paralax</span>
+        <div class="ad-copy">
+          <p class="eyebrow">Advertise with us</p>
+          <p>Real-time market data, expert insights and global coverage.</p>
+          <a class="button button--ad" href="#">Learn More</a>
+        </div>
+        <img src="assets/ad-workers.png" alt="" class="ad-machine">
+      </div>
+    </aside>
+
+    <header class="site-header">
+      <div class="breaking-bar">
+        <div class="breaking-bar__inner">
+          <div class="breaking-copy">
+            <span>BREAKING</span>
+            <p>Amazon to buy Globalstar to bolster Leo satellite business</p>
+            <i></i>
+            <time datetime="PT15M">15 minutes ago</time>
+          </div>
+          <button class="breaking-close" type="button" aria-label="Dismiss breaking news">
+            <img src="assets/icon-close.svg" alt="">
+          </button>
+        </div>
+      </div>
+
+      <div class="main-nav">
+        <div class="main-nav__inner">
+          <a class="figma-logo" href="#" aria-label="Mining.com.au home">
+            <img src="assets/logo-1.svg" alt="" class="lg-1">
+            <img src="assets/logo-2.svg" alt="" class="lg-2">
+            <img src="assets/logo-3.svg" alt="" class="lg-3">
+            <img src="assets/logo-4.svg" alt="" class="lg-4">
+            <img src="assets/logo-5.svg" alt="" class="lg-5">
+            <img src="assets/logo-6.svg" alt="" class="lg-6">
+            <img src="assets/logo-7.svg" alt="" class="lg-7">
+            <img src="assets/logo-8.svg" alt="" class="lg-8">
+          </a>
+          <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <nav class="nav-menu" aria-label="Primary navigation">
+            <a class="active" href="#">Home</a>
+            <a href="#">Commodities <img src="assets/icon-chevron-down.svg" alt=""></a>
+            <a href="#">Regions <img src="assets/icon-chevron-down.svg" alt=""></a>
+            <a href="#">Events</a>
+            <a href="#">Video</a>
+            <a href="#">Watchlist</a>
+            <a href="#">View More <img src="assets/icon-chevron-down.svg" alt=""></a>
+          </nav>
+          <div class="nav-actions">
+            <button class="search-button" type="button" aria-label="Search">
+              <img src="assets/icon-search.svg" alt="">
+            </button>
+            <a class="button button--signin" href="#">Sign In</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="stock-ticker" aria-label="Market ticker">
+        <div class="stock-ticker__track">
+          <div class="stock-item"><span>RIO.AX 118.32</span><img src="assets/spark-up.svg" alt=""><b class="up">+1.54%</b></div>
+          <div class="stock-item"><span>RIO.AX 118.32</span><img src="assets/spark-down.svg" alt=""><b class="down">-0.77%</b></div>
+          <div class="stock-item"><span>RIO.AX 118.32</span><img src="assets/spark-up.svg" alt=""><b class="up">+1.54%</b></div>
+          <div class="stock-item"><span>RIO.AX 118.32</span><img src="assets/spark-down.svg" alt=""><b class="down">-0.77%</b></div>
+          <div class="stock-item"><span>RIO.AX 118.32</span><img src="assets/spark-up.svg" alt=""><b class="up">+1.54%</b></div>
+          <div class="stock-item"><span>RIO.AX 118.32</span><img src="assets/spark-down.svg" alt=""><b class="down">-0.77%</b></div>
+          <div class="stock-item"><span>RIO.AX 118.32</span><img src="assets/spark-up.svg" alt=""><b class="up">+1.54%</b></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="wire">
+      <div class="wire__inner container">
+        <img src="assets/mdf-logo.svg" alt="Mining Data Feed" class="wire-logo">
+        <button class="round-arrow" type="button" data-wire-prev aria-label="Previous news">‹</button>
+        <div class="wire-track" data-wire-track>
+          <article class="wire-card">
+            <h2>Cover Girl Announces Star Shine Makeup Line is Due for Next December</h2>
+            <p><span>NEWS</span><i></i>September 29, 2027</p>
+          </article>
+          <article class="wire-card">
+            <h2>Gold explorer reports new targets after high-grade drilling</h2>
+            <p><span>ASX</span><i></i>September 29, 2027</p>
+          </article>
+          <article class="wire-card">
+            <h2><span class="exclusive-badge">Exclusive</span> $2.6 million raise fuels American Uranium’s grow...</h2>
+            <p><span>DATA</span><i></i>September 29, 2027</p>
+          </article>
+          <article class="wire-card">
+            <h2>Battery metals update tracks lithium and nickel pressure</h2>
+            <p><span>LIVE</span><i></i>September 29, 2027</p>
+          </article>
+          <article class="wire-card">
+            <h2><span class="exclusive-badge">Exclusive</span> $2.6 million raise fuels American Uranium’s...</h2>
+            <p><span>MINING</span><i></i>September 29, 2027</p>
+          </article>
+        </div>
+        <button class="round-arrow" type="button" data-wire-next aria-label="Next news">›</button>
+      </div>
+    </section>
+
+    <main id="main">
+      <section class="hero-section">
+        <div class="container">
+          <p class="section-kicker">Providing Global Mining Information</p>
+          <div class="chips" aria-label="Topic filters">
+            <button type="button" class="chip chip--icon" aria-label="Filter topics"><img src="assets/icon-sliders.svg" alt=""></button>
+            <button type="button" class="chip">All</button>
+            <button type="button" class="chip">Mining News</button>
+            <button type="button" class="chip">Interviews</button>
+            <button type="button" class="chip">Critical Minerals</button>
+            <button type="button" class="chip">Energy Transition</button>
+            <button type="button" class="chip">Gold</button>
+            <button type="button" class="chip">Copper</button>
+            <button type="button" class="chip">ESG</button>
+            <button type="button" class="chip">Uranium</button>
+            <button type="button" class="chip chip--more">More <img src="assets/icon-chevron-down.svg" alt=""></button>
+          </div>
+
+          <div class="hero-grid">
+            <section class="latest-panel" aria-labelledby="most-title">
+              <div class="section-title section-title--compact">
+                <span></span>
+                <h2 id="most-title">Most Read</h2>
+                <b>Today</b>
+              </div>
+              <ol class="rank-list">
+                <li><a href="#"><span>01</span>BHP flags major copper expansion as demand from AI a...</a></li>
+                <li><a href="#"><span>02</span>BHP flags major copper expansion as demand from AI a...</a></li>
+                <li><a href="#"><span>03</span>BHP flags major copper expansion as demand from AI a...</a></li>
+                <li><a href="#"><span>04</span>BHP flags major copper expansion as demand from AI a...</a></li>
+                <li><a href="#"><span>05</span>BHP flags major copper expansion as demand from AI a...</a></li>
+                <li><a href="#"><span>06</span>BHP flags major copper expansion as demand from AI a...</a></li>
+              </ol>
+              <a class="view-link" href="#">View All <img src="assets/icon-chevron-right.svg" alt=""></a>
+            </section>
+
+            <section class="lead-story">
+              <article class="feature-card feature-card--large">
+                <img src="assets/hero-main.png" alt="Mining workers at an industrial mining site">
+                <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                <h1>The Future of Critical Minerals Supply Chains</h1>
+                <p>How new investments and supply diversification and reshaping the global minerals landscape</p>
+              </article>
+              <div class="mini-grid">
+                <article class="small-story">
+                  <img src="assets/news-1.png" alt="Drilling rig on a mining site">
+                  <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                  <h2>Copper crunch looms as global demand out...</h2>
+                </article>
+                <article class="small-story">
+                  <img src="assets/news-1.png" alt="Drilling rig on a mining site">
+                  <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                  <h2>Copper crunch looms as global demand out...</h2>
+                </article>
+              </div>
+            </section>
+
+            <aside class="market-card latest-news-card" aria-labelledby="latest-title">
+              <div class="section-title section-title--compact">
+                <span></span>
+                <h2 id="latest-title">Latest News</h2>
+                <b class="live-badge">Live</b>
+              </div>
+              <ol class="timeline-list">
+                <li><time>32m</time><a href="#">BHP flags major copper expansion as demand from AI...</a></li>
+                <li><time>50m</time><a href="#">BHP flags major copper expansion as demand from AI...</a></li>
+                <li><time>1h</time><a href="#">BHP flags major copper expansion as demand from AI...</a></li>
+                <li><time>2h</time><a href="#">BHP flags major copper expansion as demand from AI...</a></li>
+                <li><time>3h</time><a href="#">BHP flags major copper expansion as demand from AI...</a></li>
+                <li><time>4h</time><a href="#">BHP flags major copper expansion as demand from AI...</a></li>
+              </ol>
+              <a class="view-link latest-view" href="#">View All <img src="assets/icon-chevron-right.svg" alt=""></a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="more-media-section">
+        <div class="container media-grid">
+          <section class="media-column">
+            <div class="media-heading">
+              <span></span>
+              <h2>More Stories</h2>
+              <a href="#">View All <img src="assets/icon-chevron-right.svg" alt=""></a>
+            </div>
+            <article class="media-item">
+              <img src="assets/story-drill-1.png" alt="Drilling rig at a mining site">
+              <div>
+                <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                <h3>Drilling begins at Hammer Metals’ Kalman Project</h3>
+              </div>
+            </article>
+            <article class="media-item">
+              <img src="assets/story-drill-2.png" alt="Aerial view of drilling and exploration equipment">
+              <div>
+                <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                <h3>Ausenco-led study to deliver comprehensive ou...</h3>
+              </div>
+            </article>
+            <article class="media-item">
+              <img src="assets/story-drill-3.png" alt="Mining processing infrastructure">
+              <div>
+                <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                <h3>Rapid Critical Metals expands silver footprint ...</h3>
+              </div>
+            </article>
+          </section>
+
+          <section class="media-column video-column">
+            <div class="media-heading">
+              <span></span>
+              <h2>Videos</h2>
+              <a href="#">View All <img src="assets/icon-chevron-right.svg" alt=""></a>
+            </div>
+            <article class="media-item video-item">
+              <div class="thumb-wrap">
+                <img src="assets/video-thumb.png" alt="Video thumbnail of an outdoor mining area">
+                <b class="play-button"></b>
+                <em>12:07</em>
+              </div>
+              <div>
+                <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                <h3>Lodestar unpacks drilling and discovery across t...</h3>
+              </div>
+            </article>
+            <article class="media-item video-item">
+              <div class="thumb-wrap">
+                <img src="assets/video-thumb.png" alt="Video thumbnail of an outdoor mining area">
+                <b class="play-button"></b>
+                <em>12:07</em>
+              </div>
+              <div>
+                <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                <h3>Lodestar unpacks drilling and discovery across t...</h3>
+              </div>
+            </article>
+            <article class="media-item video-item">
+              <div class="thumb-wrap">
+                <img src="assets/video-thumb.png" alt="Video thumbnail of an outdoor mining area">
+                <b class="play-button"></b>
+                <em>12:07</em>
+              </div>
+              <div>
+                <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                <h3>Lodestar unpacks drilling and discovery across t...</h3>
+              </div>
+            </article>
+          </section>
+
+          <section class="media-column podcast-column">
+            <div class="media-heading">
+              <span></span>
+              <h2>Podcasts</h2>
+              <a href="#">View All <img src="assets/icon-chevron-right.svg" alt=""></a>
+            </div>
+            <article class="media-item podcast-item">
+              <div class="thumb-wrap">
+                <img src="assets/podcast-thumb.png" alt="Mining podcast microphone artwork">
+                <b class="headphone-icon"></b>
+              </div>
+              <div>
+                <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                <h3>Lodestar unpacks drilling discovery across three conti...</h3>
+              </div>
+            </article>
+            <article class="media-item podcast-item">
+              <div class="thumb-wrap">
+                <img src="assets/podcast-thumb.png" alt="Mining podcast microphone artwork">
+                <b class="headphone-icon"></b>
+              </div>
+              <div>
+                <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                <h3>Lodestar unpacks drilling discovery across three conti...</h3>
+              </div>
+            </article>
+            <article class="media-item podcast-item">
+              <div class="thumb-wrap">
+                <img src="assets/podcast-thumb.png" alt="Mining podcast microphone artwork">
+                <b class="headphone-icon"></b>
+              </div>
+              <div>
+                <div class="story-meta"><span>Gold</span><i></i>2 hours ago</div>
+                <h3>Lodestar unpacks drilling discovery across three conti...</h3>
+              </div>
+            </article>
+          </section>
+
+          <aside class="side-ad" aria-label="Advertisement">
+            <img src="assets/ad-normal.png" alt="">
+            <span>AD Normal</span>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="section-title">
+            <span></span>
+            <h2>Mining News</h2>
+            <hr>
+          </div>
+          <div class="news-layout">
+            <article class="feature-card">
+              <img src="assets/card-1.png" alt="Large mining excavator at work">
+              <div class="story-meta"><span>NEWS</span><i></i>September 29, 2027</div>
+              <h2>Global miners position portfolios for the next copper cycle</h2>
+              <p>Project developers and producers are moving quickly as electrification demand reshapes supply strategy.</p>
+            </article>
+            <div class="story-list">
+              <article>
+                <img src="assets/card-2.png" alt="Industrial mining landscape">
+                <div>
+                  <div class="story-meta"><span>ANALYSIS</span><i></i>Today</div>
+                  <h3>Why gold producers are getting fresh attention</h3>
+                </div>
+              </article>
+              <article>
+                <img src="assets/news-1.png" alt="Mining stockpile and conveyor">
+                <div>
+                  <div class="story-meta"><span>COMPANIES</span><i></i>Yesterday</div>
+                  <h3>Explorers define drill-ready targets in Western Australia</h3>
+                </div>
+              </article>
+              <article>
+                <img src="assets/news-2.png" alt="Mine worker inspecting operation">
+                <div>
+                  <div class="story-meta"><span>MARKETS</span><i></i>2 days ago</div>
+                  <h3>Battery metal pricing remains volatile after restocking cycle</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="data-band">
+        <div class="container data-grid">
+          <article>
+            <p>ASX Materials</p>
+            <strong>18,420.5</strong>
+            <span class="up">+124.50</span>
+          </article>
+          <article>
+            <p>Gold Futures</p>
+            <strong>3,368.70</strong>
+            <span class="up">+27.65</span>
+          </article>
+          <article>
+            <p>Iron Ore</p>
+            <strong>104.20</strong>
+            <span class="down">-1.25</span>
+          </article>
+          <article>
+            <p>Uranium</p>
+            <strong>77.25</strong>
+            <span class="up">+0.85</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block section-block--muted">
+        <div class="container">
+          <div class="section-title">
+            <span></span>
+            <h2>Mining and Exploration Companies</h2>
+            <hr>
+          </div>
+          <div class="info-grid">
+            <article>
+              <h3>Mining and Exploration Companies</h3>
+              <p>We showcase mining and exploration companies driving growth through discovery, development, and strategic project advancement across global resource markets.</p>
+              <p>Coverage spans ASX, TSX, TSX-V, NYSE, and international mining companies across gold, copper, lithium, uranium, iron ore, rare earths, and critical minerals.</p>
+            </article>
+            <article>
+              <h3>Mining Mergers and Acquisitions</h3>
+              <p>Stay informed on mining mergers, acquisitions, investments, and strategic transactions shaping the global resources sector.</p>
+              <p>Follow strategic acquisitions, divestments, joint ventures, royalty agreements, streaming deals, and cross-border transactions influencing the mining landscape.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section">
+        <div class="container faq-grid">
+          <div>
+            <div class="section-title">
+              <span></span>
+              <h2>FAQ</h2>
+              <hr>
+            </div>
+            <p class="faq-intro">Quick answers about Mining.com.au, market coverage, advertising and how readers use mining news.</p>
+          </div>
+          <div class="faq-columns">
+            <div class="faq-column">
+              <button class="faq-item active" type="button">
+                <span>What is Mining.com.au?</span><b>⌃</b>
+                <p>Mining.com.au is a mining news and data platform covering markets, companies, exploration, commodities and global resources trends.</p>
+              </button>
+              <button class="faq-item" type="button"><span>What is the most valuable commodity in mining?</span><b>⌄</b><p>Values shift over time, but gold, copper, iron ore and uranium are major tracked markets.</p></button>
+              <button class="faq-item" type="button"><span>Why is Australia a leader in mining?</span><b>⌄</b><p>Australia combines large resource endowment, technical capability and active capital markets.</p></button>
+            </div>
+            <div class="faq-column">
+              <button class="faq-item" type="button"><span>How can I invest in mining stocks?</span><b>⌄</b><p>Investors usually compare company projects, balance sheets, commodity exposure and market risk.</p></button>
+              <button class="faq-item" type="button"><span>What are current mining industry trends?</span><b>⌄</b><p>Critical minerals, supply security, electrification and disciplined capital allocation are major themes.</p></button>
+              <button class="faq-item" type="button"><span>Do you offer sponsorship opportunities?</span><b>⌄</b><p>Yes, brands can enquire about advertising, newsletter and content partnership opportunities.</p></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <div class="container">
+          <div class="cta-card">
+            <div class="cta-copy">
+              <h2>Stay Ahead of the Mining Market</h2>
+              <p>Real-time news, commodity moves, and analysis.</p>
+              <div>
+                <a class="button button--light" href="#">Latest Analysis</a>
+                <a class="button button--brand" href="#">Get Market Alerts</a>
+              </div>
+            </div>
+            <img src="assets/cta-orb.png" alt="" aria-hidden="true">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-newsletter container">
+        <div>
+          <h2>Subscribe to our Newsletter</h2>
+          <p>Daily news and expert analysis, it's free to subscribe.</p>
+        </div>
+        <form>
+          <label>
+            <span class="sr-only">Full name</span>
+            <input type="text" placeholder="Full Name">
+          </label>
+          <label>
+            <span class="sr-only">Email address</span>
+            <input type="email" placeholder="Enter email address">
+          </label>
+          <button class="button button--brand" type="submit">Subscribe</button>
+          <p>Read about our <a href="#">privacy policy.</a></p>
+        </form>
+      </div>
+      <div class="footer-main container">
+        <div>
+          <a class="brand brand--footer" href="#"><span class="brand-mark"></span><span class="brand-word">Mining<span>.com.au</span></span></a>
+          <p>Global mining news, market intelligence and resource-sector analysis.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="#">News</a>
+          <a href="#">Companies</a>
+          <a href="#">Markets</a>
+          <a href="#">Interviews</a>
+          <a href="#">Advertise</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
